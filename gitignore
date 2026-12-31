@@ -1,0 +1,7 @@
+#workspace
+**.vscode/
+**.git/
+**.agents/
+**.claude/
+.venv/
+**env
